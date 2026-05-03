@@ -4,10 +4,10 @@ const { ApolloServer } = require('@apollo/server');
 //levanta un servidor HTTP propio sin necesitar Express
 const { startStandaloneServer } = require('@apollo/server/standalone');
 const mongoose = require('mongoose');
-const typeDefs  = require('./graphql/typeDefs');
+const typeDefs = require('./graphql/typeDefs');
 
 //contiene la lógica que ejecuta cada query
-const resolvers = require('./graphql/resolvers/resolvers');nom 
+const resolvers = require('./graphql/resolvers/indexResolvers');
 
 //se ejecuta en cada request para leer el JWT y dejar el usuario disponible
 const { buildContext } = require('./middleware');
@@ -25,7 +25,7 @@ async function start() {
     listen: { port: Number(process.env.PORT) || 3001 }
   });
 
-  console.log("Server Started at port ${url}");
+  console.log('Server Started at port ${url}');
 }
 
 start().catch((err) => {
