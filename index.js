@@ -1,4 +1,3 @@
-
 require('dotenv').config();
 const { ApolloServer } = require('@apollo/server');
 
@@ -8,10 +7,10 @@ const mongoose = require('mongoose');
 const typeDefs  = require('./graphql/typeDefs');
 
 //contiene la lógica que ejecuta cada query
-const resolvers = require('./graphql/resolvers');
+const resolvers = require('./graphql/resolvers/resolvers');nom 
 
 //se ejecuta en cada request para leer el JWT y dejar el usuario disponible
-const { buildContext } = require('./context');
+const { buildContext } = require('./middleware');
 const server = new ApolloServer({ typeDefs, resolvers });
 
 async function start() {
@@ -26,7 +25,7 @@ async function start() {
     listen: { port: Number(process.env.PORT) || 3001 }
   });
 
-  console.log(`Server Started at port ${url}`);
+  console.log("Server Started at port ${url}");
 }
 
 start().catch((err) => {
