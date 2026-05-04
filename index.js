@@ -25,7 +25,7 @@ async function start() {
     listen: { port: Number(process.env.PORT) || 3001 }
   });
 
-  console.log('Server Started at port ${url}');
+  console.log(`Server Started at port ${url}`);
 }
 
 start().catch((err) => {

@@ -49,22 +49,24 @@ El servidor corre en http://localhost:3001.
 ## Estructura del proyecto
 
 
+```text
 GraphQL-API/
 ├── graphql/
-│   ├── typeDefs.js                  # Definicion de tipos y queries GraphQL
+│   ├── typeDefs.js                  # Definición de tipos y queries GraphQL
 │   └── resolvers/
 │       ├── indexResolvers.js        # Une todos los resolvers en un solo objeto
 │       ├── vehicleResolver.js       # Consultas de vehículos
 │       └── inboxResolver.js         # Consultas de preguntas y respuestas
 ├── models/
 │   ├── User.js                      # Modelo de usuario
-│   ├── Vehicle.js                   # Modelo de vehiculo
+│   ├── Vehicle.js                   # Modelo de vehículo
 │   ├── Question.js                  # Modelo de pregunta
 │   └── Answer.js                    # Modelo de respuesta
-├── middleware.js                    # Autenticacion JWT por request
+├── middleware.js                    # Autenticación JWT por request
 ├── index.js                         # Entrada principal del servidor
 ├── .env                             # Variables de entorno (no subir al repo)
 └── package.json
+```
 
 
 ---
